@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Comic Republic",
+    "description": "Nigeria's premier comic hub with superhero content.",
+    "link": "https://comicrepublic.com"
+  },
+  {
+    "name": "Oya Chronicles",
+    "description": "African fantasy comics with rich storytelling.",
+    "link": "https://oyachronicles.com"
+  },
+  {
+    "name": "Kwezi Comics",
+    "description": "South African comics exploring local culture and heroes.",
+    "link": "https://kwezi.com"
+  },
+  {
+    "name": "African Comics Online",
+    "description": "Platform for discovering independent African comics.",
+    "link": "https://africancomics.online"
+  }
+]
